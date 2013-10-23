@@ -42,7 +42,7 @@ If no exceptions occur when trying to establish communications, we now have a wo
 See the JavaDoc of the BayouBot class and other wiki pages to  learn how to use the BayouBot object.
 
 # Putting It All Together
-The following code is an example of how to make a BayouBot object from a Bluetooth device named BayouBot and  tell it to turn on and LED.
+The following code is an example of how to make a BayouBot object from a Bluetooth device named BayouBot and  tell it to turn on an LED.
 ```java
 import java.io.IOException;
 
