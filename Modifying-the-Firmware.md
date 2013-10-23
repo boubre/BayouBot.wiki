@@ -1,0 +1,5 @@
+# Overview
+This page is on an advanced topic. The average user of the BayouBot should not attempt to modify the firmware, but more advanced users with the intent of modding the BayouBot are more than welcome to do so and this page may serve as a starting point for them. It assumes that the reader has a working knowledge of C and of AVR chips.  The reader should also be able to look at AVR Libc documentation an examples online. Additonally, the reader should have an AVR programmer capable of in system programming (ISP) or some other way of programming the  BayouBot's firmware.  All of the development of the BayouBot was done in Linux (Ubuntu, specifically) and  the commands given in the makefile will not work on all systems, so the reader may have to figure out equivalent commands for his or her operating system and development software.
+
+# Programming the AVR
+This section is still being written...
